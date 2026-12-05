@@ -259,6 +259,7 @@ function gatesRender() {
     const s = stats(v1, '2020_24'); const dir = direction(s.weighted, s.plain);
     h += `<p>You predicted: <b>${{ higher: 'higher', lower: 'lower', same: 'about the same' }[gate.pred]}</b>. The weighted average is <b>${DIR_TEXT[dir]}</b> the plain average.</p><p class="muted">${esc(reasonFor(v1))}</p>`;
   }
+  if (typeof surpriseSync === 'function') surpriseSync();
 
   // Step B
   if (gate.revealed) {

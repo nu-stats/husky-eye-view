@@ -124,3 +124,14 @@ details { margin: 8px 0 14px; }
 .sidebyside table.calc { min-width: 0; }
 .sidebyside .tablewrap { max-width: none; }
 #calcs table.calc td.l { white-space: normal; }
+
+/* "A little surprise" button (Part 3 only) and its card. The button sits at the right end of the heading row. */
+.h-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 26px 0 8px; padding-bottom: 6px; border-bottom: 1px solid var(--border); }
+.h-row h2 { margin: 0; padding: 0; border: 0; }
+.surprise-btn { padding: 4px 12px; font-size: .85rem; background: rgba(255,255,255,.06); color: var(--text2); border: 1px solid var(--border-hover); flex: none; }
+.surprise-btn:hover { background: rgba(255,255,255,.12); color: var(--text); filter: none; }
+.dog-surprise { position: fixed; inset: 0; z-index: 4000; display: flex; align-items: center; justify-content: center; background: rgba(0, 0, 0, 0.6); }
+.dog-surprise-card { margin: 0; max-width: min(92vw, 900px); padding: 10px; border-radius: 10px; background: rgba(16, 20, 26, 0.97); box-shadow: 0 12px 40px rgba(0, 0, 0, 0.6); }
+.dog-surprise-card img { display: block; max-width: 100%; max-height: 74vh; border-radius: 6px; }
+.dog-surprise-card figcaption { display: flex; justify-content: space-between; align-items: center; margin-top: 8px; }
+.dog-surprise-card .close { padding: 2px 12px; font-size: 1.3rem; line-height: 1.2; background: transparent; border: 1px solid var(--border-hover); color: var(--text2); }
